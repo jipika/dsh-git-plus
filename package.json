@@ -28,9 +28,15 @@
     "lib/client.js",
     "README.md",
     "assets/",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "engines": {
     "node": "^22.19.0 || >=24.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-git-plus.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-git-plus#readme"
 }
